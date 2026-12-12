@@ -11,7 +11,7 @@
     // SQLite-backed Durable Objects run on the Workers Free plan.
     "migrations": [{ "tag": "v1", "new_sqlite_classes": ["TunnelDO"] }],
     // Serve on your own domain instead of *.workers.dev:
-    // "routes": [{ "pattern": "relay.example.com", "custom_domain": true }],
+    "routes": [{ "pattern": "relay.ctrlife.top", "custom_domain": true }],
     "vars": {
         // Optional, all of them. Secrets go through `wrangler secret put`:
         //   RELAY_REGISTRATION_KEY  shared key desktops must present
